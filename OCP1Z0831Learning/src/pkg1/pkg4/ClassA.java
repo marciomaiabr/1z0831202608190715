@@ -1,4 +1,4 @@
-package pkg1.pkg12;
+package pkg1.pkg5;
 
 public class ClassA {
 
